@@ -1,30 +1,34 @@
-# JrDesign — Portafolio de Johan Rivera
+# Portafolio de Johan Rivera
 
-Portafolio personal como Desarrollador Frontend, construido desde cero con HTML, CSS y JavaScript puro (sin frameworks).
+Portafolio personal como Desarrollador Full Stack, hecho con HTML, CSS y JavaScript puro, sin frameworks.
 
 ## 🔗 Demo en vivo
 [johanrf.github.io/-Johan-s-Portfolio](https://johanrf.github.io/-Johan-s-Portfolio/)
 
 ## 📋 Qué incluye
-- Sección de proyectos con demos en vivo y enlaces a código
-- Sección de habilidades organizada por nivel (base sólida / en progreso / herramientas de IA)
-- Modo claro y oscuro con toggle persistente
-- Diseño responsive, mobile-first
+- Portada con un paisaje ilustrado en SVG que pasa de día a noche con el tema
+- Proyectos en bandas de color, con enlaces para probarlos: FinApp, NapGuard y E-Commerce Moda Tradicional
+- Habilidades, sobre mí y contacto, con botón para copiar el correo
+- Modo claro y oscuro: sigue el del sistema y recuerda el que elijas
+- Diseño adaptado a computadora, tablet y celular
 
 ## 🛠️ Tecnologías
 - HTML5 semántico
-- CSS3 (variables CSS, Flexbox, Grid)
-- JavaScript (ES6+) para el toggle de tema
+- CSS3 (variables, `light-dark()`, Flexbox, Grid)
+- JavaScript (ES6+) para el tema y el botón de copiar
+
+## 📁 Archivos
+- `index.html`: contenido y paisaje
+- `style.css`: colores, diseño y pantallas
+- `script.js`: tema y botón de copiar
+- `img/`: capturas y foto
 
 ## 🚀 Cómo correrlo localmente
-\`\`\`bash
+```bash
 git clone https://github.com/JohanRF/-Johan-s-Portfolio.git
-cd -Johan-s-Portfolio
+cd -- -Johan-s-Portfolio
 # abrir index.html directamente en el navegador
-\`\`\`
-
-## 🧠 Qué aprendí
-Construir un sistema de theming completo con variables CSS (`--bg`, `--accent`, `--text`, etc.) que cambian dinámicamente según el atributo `data-theme`, sin depender de ninguna librería.
+```
 
 ## 📌 Estado del proyecto
-Activo — se actualiza a medida que sumo nuevos proyectos y afino contenido.
+Activo. Se actualiza a medida que sumo proyectos.
