@@ -152,7 +152,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 	box-shadow: 0 0 50px #0004;
 }
 .finapp img { object-position: 0 0; }
-.napguard img { object-fit: contain; background: #f5ede1; }
+.napguard img { aspect-ratio: auto; }
 .ecommerce img { object-position: 50% 0; }
 
 .otro { padding-top: 26px; font-size: 17px; }
