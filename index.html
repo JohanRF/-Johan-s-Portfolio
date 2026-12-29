@@ -1,236 +1,204 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>JrDesign</title>
+	<title>Johan Rivera | Desarrollador Full Stack</title>
+	<meta name="description" content="Johan Rivera, Desarrollador Full Stack en Lima, Perú. Proyectos web y de escritorio que puedes probar en línea.">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Johan Rivera | Desarrollador Full Stack">
+	<meta property="og:description" content="Proyectos web y de escritorio que puedes probar en línea.">
+	<meta property="og:url" content="https://johanrf.github.io/-Johan-s-Portfolio/">
+	<meta property="og:image" content="https://johanrf.github.io/-Johan-s-Portfolio/img/finapp.jpg">
 
-	<!-- GOOOGLE FONTS -->
+	<!-- Fuentes -->
 	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@600&family=Space+Grotesk:wght@500;700&display=swap">
 
 	<link rel="stylesheet" href="style.css">
 
-	<script src="script.js"></script>
-	<script src="https://kit.fontawesome.com/4e26a4ebf9.js" crossorigin="anonymous"></script>
+	<!-- Aplica el tema guardado antes de pintar la página, para que no parpadee -->
+	<script>
+		try {
+			const guardado = localStorage.getItem('tema');
+			if (guardado) document.documentElement.dataset.theme = guardado;
+		} catch {}
+	</script>
+	<script src="script.js" defer></script>
 </head>
 <body>
-	<!-- HEAD + NAV -->
-	<header>
-		<nav>
-			<div class="logo">
-				<span class="prompt">&gt;_</span>JrDesign <span class="cursor"></span>
-			</div>
-			<ul class="navLinks">
-				<li><a href="#inicio">Inicio</a></li>
-				<li><a href="#sobreMi">Sobre mí</a></li>
-				<li><a href="#proyectos">Proyectos</a></li>
-				<li><a href="#habilidades">Habilidades</a></li>
-				<li><a href="#contacto">Contactame</a></li>
-			</ul>
-			<button class="themeToggle" onclick="toggleTheme()">
-				<i class="fa-regular fa-moon iconMoon"></i>
-				<i class="fa-regular fa-sun iconSun"></i>
+	<a class="saltar" href="#proyectos">Saltar a los proyectos</a>
+
+	<!-- PORTADA: el paisaje cambia de día a noche con el tema -->
+	<div class="portada" id="inicio">
+		<svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+			<g class="estrellas" fill="light-dark(transparent,#dff3fa)"><circle cx="0" cy="0" r="1"/><circle cx="337" cy="53" r="1.7"/><circle cx="1011" cy="47" r="1"/><circle cx="1348" cy="418" r="1.7"/><circle cx="85" cy="35" r="2.4"/><circle cx="422" cy="188" r="1"/><circle cx="759" cy="17" r="1.7"/><circle cx="1433" cy="423" r="1"/><circle cx="170" cy="140" r="1.7"/><circle cx="1181" cy="357" r="1.7"/><circle cx="1518" cy="68" r="2.4"/><circle cx="255" cy="315" r="1"/><circle cx="1266" cy="402" r="1"/><circle cx="3" cy="213" r="1.7"/><circle cx="340" cy="130" r="2.4"/><circle cx="1351" cy="87" r="2.4"/><circle cx="88" cy="428" r="1"/><circle cx="425" cy="15" r="1.7"/><circle cx="1436" cy="272" r="1.7"/><circle cx="173" cy="283" r="2.4"/><circle cx="1184" cy="92" r="2.4"/><circle cx="1521" cy="97" r="1"/><circle cx="258" cy="208" r="1.7"/><circle cx="1269" cy="317" r="1.7"/><circle cx="6" cy="422" r="2.4"/><circle cx="343" cy="203" r="1"/><circle cx="680" cy="90" r="1.7"/><circle cx="1017" cy="83" r="2.4"/><circle cx="1354" cy="182" r="1"/><circle cx="91" cy="387" r="1.7"/><circle cx="428" cy="268" r="2.4"/><circle cx="1439" cy="117" r="2.4"/><circle cx="176" cy="422" r="1"/><circle cx="850" cy="60" r="2.4"/><circle cx="1187" cy="253" r="1"/><circle cx="1524" cy="122" r="1.7"/><circle cx="261" cy="97" r="2.4"/><circle cx="1272" cy="228" r="2.4"/><circle cx="9" cy="197" r="1"/><circle cx="346" cy="272" r="1.7"/><circle cx="683" cy="23" r="2.4"/>
+			</g>
+			<g class="astro">
+			<circle cx="1370" cy="205" r="92" fill="light-dark(#fff3c9,transparent)"/>
+			<circle cx="1370" cy="205" r="66" fill="light-dark(#ffe28a,transparent)"/>
+			<path d="M1370 125a82 82 0 1 0 62 128a66 66 0 0 1-62-128z" fill="light-dark(transparent,#f4f1dc)"/>
+			</g>
+			<g fill="light-dark(#ffffffd9,#1b3a4c)">
+			<path d="M120 300q10-44 58-40q26-50 80-26q46-18 60 26q50-4 54 40z"/>
+			<path d="M1330 390q8-34 46-30q22-38 62-20q36-12 46 20q38-2 42 30z"/>
+			</g>
+			<path d="M0 640L150 500 260 570 460 400 610 540 740 460 900 590 1090 390 1260 550 1400 470 1600 610V900H0z" fill="light-dark(#83bfd4,#173a4d)"/>
+			<path d="M460 400L610 540 560 545 500 500 480 520 440 480 400 492 380 468zM1090 390L1180 474 1150 490 1110 462 1080 492 1040 470 1010 474z" fill="light-dark(#f3fbfe,#9cc4d4)"/>
+			<path d="M1090 390L1260 550 1400 640H1130L1170 520zM460 400L610 540 700 640H500L530 520z" fill="light-dark(#5fa3bb80,#0f2c3c99)"/>
+			<path d="M0 690q200-110 420-50t400-10t420 0t360-30V900H0z" fill="light-dark(#4b91aa,#12303f)"/>
+			<path d="M0 760Q260 690 560 736T1100 730T1600 700V900H0z" fill="light-dark(#8ccbe0,#1f5266)"/>
+			<path d="M520 752q160 10 330 0M760 776q150 8 300 0M1010 754q90 6 190 0" fill="none" stroke="light-dark(#e9f8fd,#5f9db3)" stroke-width="4" stroke-linecap="round"/>
+			<g fill="light-dark(#1f6179,#0c2733)">
+			<path d="M90 590q21 50.4 50.4 84h-21q16.8 42 46.2 71.4h-151.2q29.4 -29.4 46.2 -71.4h-21q29.4 -33.6 50.4 -84zM83.7 741.2h12.6v71.4h-12.6z"/>
+			<path d="M210 660q15 36 36 60h-15q12 30 33 51.0h-108q21.0 -21.0 33 -51.0h-15q21.0 -24 36 -60zM205.5 768h9v51.0h-9z"/>
+			<path d="M320 622q19 45.6 45.6 76h-19q15.2 38 41.8 64.6h-136.8q26.6 -26.6 41.8 -64.6h-19q26.6 -30.4 45.6 -76zM314.3 758.8h11.4v64.6h-11.4z"/>
+			<path d="M1330 636q17 40.8 40.8 68h-17q13.6 34 37.4 57.8h-122.4q23.8 -23.8 37.4 -57.8h-17q23.8 -27.2 40.8 -68zM1324.9 758.4h10.2v57.8h-10.2z"/>
+			<path d="M1430 560q24 57.6 57.6 96h-24q19.2 48 52.8 81.6h-172.8q33.6 -33.6 52.8 -81.6h-24q33.6 -38.4 57.6 -96zM1422.8 732.8h14.4v81.6h-14.4z"/>
+			<path d="M1545 626q18 43.2 43.2 72h-18q14.4 36 39.6 61.2h-129.6q25.2 -25.2 39.6 -61.2h-18q25.2 -28.8 43.2 -72zM1539.6 755.6h10.8v61.2h-10.8z"/>
+			</g>
+			<path d="M0 800Q300 750 640 806T1240 800T1600 780V900H0z" fill="var(--tierra)"/>
+			<g>
+			<path d="M1070 720h130v88h-130z" fill="light-dark(#f6efe2,#6f5a4a)"/>
+			<path d="M1150 720h50v88h-50z" fill="light-dark(#dccfb9,#54443a)"/>
+			<path d="M1052 726L1112 664H1176L1218 726z" fill="light-dark(#b3261e,#7c2f29)"/>
+			<path d="M1176 664L1218 726H1150L1130 664z" fill="light-dark(#8f1c16,#5e211d)"/>
+			<path d="M1088 746h38v30h-38z" fill="light-dark(#0f5a78,#ffd982)"/>
+			<path d="M1107 746v30M1088 761h38" stroke="light-dark(#f6efe2,#6f5a4a)" stroke-width="3"/>
+			<path d="M1162 752h24v56h-24z" fill="light-dark(#7a4a34,#2f2019)"/>
+			</g>
+		</svg>
+
+		<header class="barra ancho">
+			<a class="logo" href="#inicio">&gt;_JrDesign</a>
+			<nav aria-label="Secciones">
+				<a href="#proyectos">Proyectos</a>
+				<a href="#habilidades">Habilidades</a>
+				<a href="#sobre-mi">Sobre mí</a>
+			</nav>
+			<button class="tema" id="tema" type="button" aria-label="Cambiar entre día y noche">
+				<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
 			</button>
-		</nav>
-	</header>
+			<a class="boton" href="#contacto">Contrátame</a>
+		</header>
 
-	<!-- HERO -->
-	<section id="inicio" class="hero">
-		<div class="container">
-			<p class="eyebrow">Disponible para proyectos freelance</p>
-			<h1>Desarrollador Frontend<br>Construyo interfaces que funcionan, no solo que se vean bien. HTML, CSS y JavaScript en producción.</h1>
-			<p>Cada proyecto de esta página puedes probarlo ahora mismo, no solo leerlo.</p>
+		<div class="presentacion ancho">
+			<h1>Johan Rivera</h1>
+			<p class="rol">Desarrollador Full Stack en Lima, Perú</p>
+			<p class="frase">Construyo aplicaciones web y de escritorio. Puedes probarlas ahora mismo.</p>
+			<a class="boton" href="#proyectos">Ver proyectos</a>
 		</div>
-	</section>
+	</div>
 
-	<!-- SOBRE MÍ -->
-	<section id="sobreMi">
-		<div class="container">
-			<h2>Sobre mí <span class="tag">// quién soy</span></h2>
+	<main>
+		<!-- PROYECTOS -->
+		<section id="proyectos">
+			<h2 class="ancho">Proyectos que puedes probar ahora</h2>
 
-			<div class="sobreMiGrid">
-				<div class="fotoWrapper">
-					<img src="img/johan-rivera.jpg" alt="johan-rivera" class="fotoPerfil" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-					<div class="fotoPlaceholder">Johan Rivera</div>
+			<article class="banda finapp">
+				<div class="contenido">
+					<div class="texto">
+						<h3>FinApp</h3>
+						<p>Aplicación de finanzas personales. Anotas lo que ganas y gastas, y ves en qué se va tu dinero.</p>
+						<ul>
+							<li><b>Construí</b> cuentas de usuario, búsqueda, reportes por periodo y aviso de duplicados, en español e inglés.</li>
+							<li><b>Decidí</b> escribir el SQL a mano, sin ORM, y calcular el dinero en céntimos enteros.</li>
+							<li><b>Protegí los datos:</b> cada consulta filtra por el usuario que inició sesión.</li>
+						</ul>
+						<p class="tecnologias">Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Better Auth, Neon, Vercel</p>
+						<div class="botones">
+							<a class="boton" href="https://finapp-bay.vercel.app" target="_blank" rel="noopener" aria-label="Ver FinApp en vivo">Ver en vivo</a>
+						</div>
+						<p class="nota">Código privado por ahora. Puedo mostrarlo en una entrevista.</p>
+					</div>
+					<img src="img/finapp.jpg" alt="FinApp: saldo, ingresos, salidas y lista de movimientos" width="1200" height="671" loading="lazy">
 				</div>
+			</article>
 
-				<p class="sobreMiTexto">
-				Empecé por el diseño. Me quedé por la lógica. <br>
-
-				Explorando interfaces entendí cómo se ven las cosas. Metiéndome en el código entendí por qué funcionan. Ese cambio — de <u> "esto se ve bien"</u> a <u>"esto tiene sentido"</u> — es lo que me hizo elegir desarrollo frontend en serio. <br>
-
-				Hoy disfruto tomar un diseño y convertirlo en algo que la gente puede tocar, hacer clic, usar. Cada proyecto de abajo es un problema real que resolví de principio a fin.
-			</p>
-			</div>
-		</div>
-	</section>
-		
-	<!-- PROYECTOS -->
-	<section id="proyectos">
-		<div class="container">
-			<h2>Proyectos <span class="tag">// en producción</span></h2>
-			<div class="proyectosGrid">
-				<!-- SECCION DE CARD DE MIS PROYECTOS -->
-				<!-- E-Commerce trajes-tipicos-peruanos -->
-				<article class="proyectoCard">
-					<div class="proyectoPreview">
-						<img src="img/trajes-tipicos.png" class="previewImg" alt="E-Commerce Moda Tradicional"> 
-					</div>
-					<div class="proyectoBody">
-						<h3>E-Commerce Moda Tradicional</h3>
-						<p class="proyectoTagline">Catálogo web con lógica de alquiler, venta y checkout a WhatsApp</p>
-						<p class="proyectoReto">Reto: Integración de PostgreSQL (Neon), Cloudinary y desarrollo guiado por Spec UI/UX.</p>
-						<div class="techBadges">
-							<span>Next.js</span>
-							<span>TypeScript</span>
-							<span>React</span>
-							<span>Vercel</span>
-							<span>Neon (PostgreSQL)</span>
-							<span>Cloudinary</span>
-						</div>
-						<div class="proyectoBotones">
-							<!-- Reemplaza las URL con los enlaces reales de tu Vercel y GitHub -->
-							<a href="https://panel-catalogo-trajes-tipicos.vercel.app" class="btnLive" target="_blank" rel="noopener">Ver en vivo</a>
-						</div>
-					</div>
-				</article>
-
-				<!-- APLICACION NAPGUARD -->
-				<article class="proyectoCard">
-					<div class="proyectoPreview">
-						<img src="img/napGuard-landingPage.png" alt="screenshot-landingPage-napguard" class="previewImg">
-					</div>
-					<div class="proyectoBody">
+			<article class="banda napguard">
+				<div class="contenido">
+					<div class="texto">
 						<h3>NapGuard</h3>
-						<p class="proyectoTagline">Pomodoro para ayudarte a mantener el enfoque</p>
-						<p class="proyectoReto">Reto: aprender Electron desde cero.</p>
-						<div class="techBadges">
-							<span>Electron</span>
-							<span>JavaScript</span>
-							<span>HTML</span>
-							<span>CSS</span>
-						</div>
-						<div class="proyectoBotones">
-							<a href="https://johanrf.github.io/Napguard/" class="btnLive" target="_blank" rel="noopener noreferrer">Ver en vivo</a>
-							<a href="https://github.com/JohanRF/Napguard" class="btnCode" target="_blank" rel="noopener noreferrer">Ver código</a>
+						<p>Pomodoro de escritorio que cubre la pantalla cuando toca descansar.</p>
+						<ul>
+							<li><b>Construí</b> un descanso que cubre todos los monitores y un editor con vista previa.</li>
+							<li><b>Publiqué</b> la versión 2.0, con instalador para Windows 10 y 11 y extensión para Chrome.</li>
+							<li><b>Aprendí</b> Electron desde cero.</li>
+						</ul>
+						<p class="tecnologias">Electron, JavaScript, HTML, CSS</p>
+						<div class="botones">
+							<a class="boton" href="https://johanrf.github.io/Napguard/" target="_blank" rel="noopener" aria-label="Ver NapGuard en vivo">Ver en vivo</a>
+							<a class="boton borde" href="https://github.com/JohanRF/Napguard" target="_blank" rel="noopener" aria-label="Ver código de NapGuard">Ver código</a>
 						</div>
 					</div>
-				</article>
+					<img src="img/napGuard-landingPage.jpg" alt="Pantallas de NapGuard" width="935" height="346" loading="lazy">
+				</div>
+			</article>
 
-				<!-- PAGINA DE VIDEOJUEGOS RETRO ARCADE -->
-				<article class="proyectoCard">
-					<div class="proyectoPreview">
-						<img src="img/retro-arcade-js.png" class="previewImg" alt="Game Arcade JS"> 
-					</div>
-					<div class="proyectoBody">
-						<h3>Retro Arcade JS</h3>
-						<p class="proyectoTagline">Clásicos de los 90, jugables en el navegador</p>
-						<p class="proyectoReto">Reto: dominar clases, imports y estructura modular en JS.</p>
-						<div class="techBadges">
-							<span>JavaScript</span>
-							<span>HTML</span>
-							<span>CSS</span>
-						</div>
-						<div class="proyectoBotones">
-							<a href="https://johanrf.github.io/Retro-Arcade-JS/" class="btnLive" target="_blank" rel="noopener">Ver en vivo</a>
-							<a href="https://github.com/JohanRF/Retro-Arcade-JS" class="btnCode" target="_blank" rel="noopener">Ver código</a>
+			<article class="banda ecommerce">
+				<div class="contenido">
+					<div class="texto">
+						<h3>E-Commerce Moda Tradicional</h3>
+						<p>Catálogo de trajes típicos de la sierra peruana, en venta y alquiler, con el pedido por WhatsApp.</p>
+						<ul>
+							<li><b>Por qué lo hice:</b> quería entender cómo funcionan tiendas como Saga Falabella, Ripley o Mercado Libre.</li>
+							<li><b>Construí</b> filtros por categoría y por venta o alquiler, fichas de producto y un pedido en tres pasos.</li>
+							<li><b>Aprendí</b> Next.js, TypeScript, Cloudinary y a publicar en Vercel.</li>
+						</ul>
+						<p class="tecnologias">Next.js, TypeScript, React, Neon (PostgreSQL), Cloudinary, Vercel</p>
+						<div class="botones">
+							<a class="boton" href="https://panel-catalogo-trajes-tipicos.vercel.app" target="_blank" rel="noopener" aria-label="Ver E-Commerce Moda Tradicional en vivo">Ver en vivo</a>
 						</div>
 					</div>
-				</article>
+					<img src="img/trajes-tipicos.jpg" alt="Catálogo Trajes Típicos con categorías y productos" width="1200" height="578" loading="lazy">
+				</div>
+			</article>
 
-				<!-- PAGINA INTERACTICA DE COLORES HEX, ChromaHex -->
-				<article class="proyectoCard">
-					<div class="proyectoPreview">
-						<img src="img/chromaHex.png" alt="ChromaHex Generador de Colores" class="previewImg">
-					</div>
-					<div class="proyectoBody">
-						<h3>ChromaHex</h3>
-						<p class="proyectoTagline">Herramienta interactiva para selección, vista previa y gestión de códigos HEX</p>
-						<p class="proyectoReto">Reto: manipulación fluida del DOM, eventos en tiempo real y persistencia con LocalStorage.</p>
-						<div class="techBadges">
-							<span>JavaScript</span>
-							<span>HTML5</span>
-							<span>CSS3</span>
-						</div>
-						<div class="proyectoBotones">
-							<!-- Recuerda colocar las URLs reales de tu proyecto -->
-							<a href="https://johanrf.github.io/ChromaHex/" class="btnLive" target="_blank" rel="noopener">Ver en vivo</a>
-							<a href="https://github.com/JohanRF/ChromaHex" class="btnCode" target="_blank" rel="noopener">Ver código</a>
-						</div>
-					</div>
-				</article>
+			<p class="otro ancho">También hice <a href="https://johanrf.github.io/ChromaHex/" target="_blank" rel="noopener">ChromaHex</a>, una herramienta de colores en JavaScript. <a href="https://github.com/JohanRF/ChromaHex" target="_blank" rel="noopener" aria-label="Ver código de ChromaHex">Ver código</a></p>
+		</section>
 
-			</div>
-		</div>
-	</section>
-
-	<!--  HABILIDADES  -->
-	<section id="habilidades">
-		<div class="container">
-			<h2>Habilidades <span class="tag">// donde estoy</span></h2>
-			<p class="habilidadesIntro">Todo lo de abajo lo aprendí construyendo los proyectos de esta pagina, no solo viendo tutoriales.</p>
-			<div class="skillsGroup">
-				<h3 class="skillsGroupTitle">Con base sólida...</h3>
-				<div class="skillsList">
-					<span class="skillBadge solid">HTML5</span>
-					<span class="skillBadge solid">CSS3 (Flexbox &amp; Grid)</span>
-					<span class="skillBadge solid">Javascript (ES6+)</span>
-					<span class="skillBadge solid">React.js</span>
-					<span class="skillBadge solid">Git &amp; Github</span>
+		<!-- HABILIDADES -->
+		<section class="habilidades ancho" id="habilidades">
+			<h2>Habilidades</h2>
+			<div class="grupos">
+				<div>
+					<h3>Web</h3>
+					<p>Next.js, React, TypeScript, JavaScript, Tailwind CSS, HTML5 y CSS3</p>
+				</div>
+				<div>
+					<h3>Datos</h3>
+					<p>PostgreSQL y SQL, Neon, Better Auth y Cloudinary</p>
+				</div>
+				<div>
+					<h3>Herramientas</h3>
+					<p>Git, GitHub, Vercel, Electron, DBngin y TablePlus</p>
 				</div>
 			</div>
+		</section>
 
-			<div class="skillsGroup">
-				<h3 class="skillsGroupTitle">En progreso ahora mismo...</h3>
-				<div class="skillsList">
-					<span class="skillBadge progress">TypeScript</span>
-					<span class="skillBadge progress">Next.js</span>
-					<span class="skillBadge progress">Electron</span>
-					<span class="skillBadge progress">PostgreSQL</span>
-				</div>
+		<!-- SOBRE MÍ -->
+		<section class="sobre-mi ancho" id="sobre-mi">
+			<img src="img/johan-rivera.jpg" alt="Johan Rivera" width="640" height="853" loading="lazy">
+			<div>
+				<h2>Empecé por el diseño. Me quedé por la lógica.</h2>
+				<p>Explorando interfaces entendí cómo se ven las cosas. Metiéndome en el código entendí por qué funcionan.</p>
+				<p>Cursé dos ciclos en ISIL y llevo varios años practicando por mi cuenta. Lo que sé lo aprendí construyendo. Ahora busco mi primer empleo formal como desarrollador full stack, en modalidad híbrida.</p>
 			</div>
+		</section>
+	</main>
 
-			<div class="skillsGroup">
-				<h3 class="skillsGroupTitle">Usando IA en mi flujo de trabajo...</h3>
-				<p class="habilidadesIntro">Las uso para acelerar tareas repetitivas y explorar soluciones, pero el código y las decisiones son mías.</p>
-				<div class="skillsList">
-					<span class="skillBadge solid">OpenCode</span>
-					<span class="skillBadge solid">GitHub Copilot</span>
-					<span class="skillBadge solid">Kiro (Agente)</span>
-					<span class="skillBadge solid">Claude</span>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<!-- FOOTER  -->
-	<footer id="contacto">
-		<div class="container">
-			<h2>¿Quieres saber más de mí?</h2>
-			<p class="footerSub">También sigo mejorando mi lógica de programación. Si quieres, puedes pasar por mis redes sociales.</p>
-
-			<div class="socialIcons">
-				<!-- GitHub -->
-				<a href="https://github.com/JohanRF" class="socialIcon" target="_blank" rel="noopener" aria-label="GitHub">
-					<i class="fa-brands fa-github"></i>
-				</a>
-
-				<!-- LinkedIn (todavía no tiene link, se ve apagado) -->
-				<a href="https://www.linkedin.com/in/johan-rivera-504a4a431/" class="socialIcon" aria-label="LinkedIn (próximamente)">
-					<i class="fa-brands fa-linkedin-in"></i>
-				</a>
-
-				<!-- Email -->
-				<a href="mailto:johanrf.dev@gmail.com" class="socialIcon" aria-label="Email">
-					<i class="fa-solid fa-envelope"></i>
-				</a>
-			</div>
-
-			<div class="footerBottom">JrDesign — 2026</div>
+	<!-- CONTACTO -->
+	<footer class="contacto ancho" id="contacto">
+		<p class="disponible">Disponible para trabajo híbrido en Lima</p>
+		<h2>¿Buscas un desarrollador full stack?</h2>
+		<p>Escríbeme por un puesto o por un proyecto freelance.</p>
+		<a class="correo" href="mailto:johanrf.dev@gmail.com">johanrf.dev@gmail.com</a>
+		<div class="botones">
+			<button class="boton" id="copiar" type="button" aria-live="polite">Copiar correo</button>
+			<a class="boton borde" href="https://www.linkedin.com/in/johan-rivera-504a4a431/" target="_blank" rel="noopener">LinkedIn</a>
+			<a class="boton borde" href="https://github.com/JohanRF" target="_blank" rel="noopener">GitHub</a>
 		</div>
 	</footer>
-
-	<script src="https://kit.fontawesome.com/4e26a4ebf9.js" crossorigin="anonymous"></script>
 </body>
 </html>
